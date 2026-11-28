@@ -1,7 +1,7 @@
 {
   "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026": {
-    "sha256": "9e001161ac6b994da31d322fe1d2e98a47520899cd8051e961417c97e256427d",
-    "retrievedAt": "2026-11-27T21:16:08.706Z",
+    "sha256": "748f0217211390ec2450e17ee23931485ad867fd6e01ac51738c16d2ebeaa1ba",
+    "retrievedAt": "2026-11-28T19:59:31.054Z",
     "etag": null,
     "lastModified": null,
     "bytes": 351388
