@@ -1,7 +1,7 @@
 {
   "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026": {
-    "sha256": "748f0217211390ec2450e17ee23931485ad867fd6e01ac51738c16d2ebeaa1ba",
-    "retrievedAt": "2026-11-28T19:59:31.054Z",
+    "sha256": "d69431f20780d2a90753676ad16411c47af91a5a196c28c8301d040b548a8cc5",
+    "retrievedAt": "2026-11-29T20:29:34.544Z",
     "etag": null,
     "lastModified": null,
     "bytes": 351388
@@ -15,7 +15,7 @@
   },
   "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm": {
     "sha256": "c1cb61e0eebdd16b97a64a199777d5001ff854e793c2e2c373ac9de4fc290d17",
-    "retrievedAt": "2026-11-27T21:16:09.261Z",
+    "retrievedAt": "2026-11-29T20:29:35.203Z",
     "etag": null,
     "lastModified": null,
     "bytes": 17007

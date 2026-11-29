@@ -1,6 +1,6 @@
 {
   "modelVersion": "fcff-2.1.0",
-  "checkedAt": "2026-11-28T19:59:45.589Z",
+  "checkedAt": "2026-11-29T20:29:47.873Z",
   "scope": "Extraction, source hashes and calculation checks; independent accounting review and forecast accuracy are not established.",
   "results": [
     {
@@ -8,7 +8,7 @@
       "periodEnd": "2026-09-26",
       "annualPeriods": 10,
       "specialized": false,
-      "inputDigest": "4f6d3adb67411635e54b94a862c80ccbd99dfbeba4ad74785d777e040271f6eb",
+      "inputDigest": "6f1d9404c5bfce98dccaf49d60e6b964619530f0d34a0ebde33949aa53b68e58",
       "perShare": 67.82945199700599,
       "findings": [
         "EXTRACTION_REVIEW",
@@ -27,7 +27,7 @@
       "periodEnd": "2026-09-26",
       "annualPeriods": 10,
       "specialized": false,
-      "inputDigest": "6f10b1bb15d8d3c206a1b1d2550acc7c72e07ee09b6a3529943920b94e76f979",
+      "inputDigest": "733da66e6852d21803107fbe39b6aecbbdb0e02131b33957f4e0ec08fd44c960",
       "perShare": 104.46919037781228,
       "findings": [
         "EXTRACTION_REVIEW",
@@ -44,7 +44,7 @@
       "periodEnd": "2026-09-30",
       "annualPeriods": 10,
       "specialized": false,
-      "inputDigest": "f4f451eab80737b0b5f5c855d928ba4c452d4b083829417fb59526e10ef6bf67",
+      "inputDigest": "1affc71149ad350c79b74e5d885a865a5601f4a361c1be92bd62a972da9996c3",
       "perShare": 220.3228344638799,
       "findings": [
         "CAPITAL_CYCLE",
@@ -65,7 +65,7 @@
       "periodEnd": "2026-09-30",
       "annualPeriods": 10,
       "specialized": true,
-      "inputDigest": "84ec0bdf0c34e21f8137ef6b7806fa1a01338e11d181c1b148f9f31674e37112",
+      "inputDigest": "1c67b39d091de9f317fe5f6ce5a19e39a0d0e4e5a54c16bbd302128f0fddaa50",
       "perShare": null,
       "findings": [
         "MISSING_debt",
@@ -78,7 +78,7 @@
       "periodEnd": "2026-09-30",
       "annualPeriods": 10,
       "specialized": false,
-      "inputDigest": "0b4ad38ca3622ab8b4df3e8aa6e892b8acb5fcb167d4fb0e2fe4d35c572e7e5a",
+      "inputDigest": "ac6dcabfe87eae9c13bd350533aea716783f4e807f712891e27b59005d1dc2c5",
       "perShare": 63.45717998183856,
       "findings": [
         "EXTRACTION_REVIEW",
@@ -96,7 +96,7 @@
       "periodEnd": "2026-07-31",
       "annualPeriods": 10,
       "specialized": false,
-      "inputDigest": "518d6e40dc63758152e1921c947862e533ef0ac79bafb978a13bb8816df84795",
+      "inputDigest": "722a02a5d928817a6e9ca36dc1964f3364f517df7a5dbc8f6c5c2f8247d03534",
       "perShare": 314.15350712527294,
       "findings": [
         "EXTRACTION_REVIEW",
@@ -114,7 +114,7 @@
       "periodEnd": "2026-09-30",
       "annualPeriods": 10,
       "specialized": false,
-      "inputDigest": "9aad257b35f6dad4edb79bac3e48ee88cfbeb1bc8229d7acef7f1e91b8357620",
+      "inputDigest": "61f8b4afb8fd8a5ade01eba746b05fbaf90bd1b2a6d2ec36423f510d6f9e5562",
       "perShare": 54.53705662764544,
       "findings": [
         "CAPITAL_CYCLE",
