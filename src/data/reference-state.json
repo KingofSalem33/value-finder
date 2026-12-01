@@ -1,63 +1,63 @@
 {
   "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026": {
-    "sha256": "d69431f20780d2a90753676ad16411c47af91a5a196c28c8301d040b548a8cc5",
-    "retrievedAt": "2026-11-29T20:29:34.544Z",
+    "sha256": "08aa4090768049bc310ddfb995ae491e5d4ae9c1956d247d8794674d96308f0e",
+    "retrievedAt": "2026-12-01T01:59:08.722Z",
     "etag": null,
     "lastModified": null,
-    "bytes": 351388
+    "bytes": 352933
   },
   "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ctryprem.html": {
     "sha256": "ea30d57fc0858072c520930e2e5b8a5e5affdce81f7f2e1f9054efab79959dbc",
-    "retrievedAt": "2026-11-16T22:00:01.378Z",
+    "retrievedAt": "2026-12-01T01:59:09.570Z",
     "etag": null,
     "lastModified": null,
     "bytes": 277049
   },
   "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm": {
-    "sha256": "c1cb61e0eebdd16b97a64a199777d5001ff854e793c2e2c373ac9de4fc290d17",
-    "retrievedAt": "2026-11-29T20:29:35.203Z",
+    "sha256": "333ede56d19b73066e96ee82c099295281334c4ed4f765869f0d2bf19ce9e626",
+    "retrievedAt": "2026-12-01T01:59:09.838Z",
     "etag": null,
     "lastModified": null,
-    "bytes": 17007
+    "bytes": 17241
   },
   "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ratings.html": {
     "sha256": "71d5dba40bd0659b7d6fe6f0e2d25036442d66b3c5e309480d0c9b48b2c3ba63",
-    "retrievedAt": "2026-11-16T22:00:02.228Z",
+    "retrievedAt": "2026-12-01T01:59:10.224Z",
     "etag": null,
     "lastModified": null,
     "bytes": 49398
   },
   "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Betas.html": {
     "sha256": "10993bab71504e2449ccdd9e3d67fa4da983bed380b2f4486e5200a7b258616b",
-    "retrievedAt": "2026-11-16T22:00:03.101Z",
+    "retrievedAt": "2026-12-01T01:59:11.032Z",
     "etag": null,
     "lastModified": null,
     "bytes": 464334
   },
   "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html": {
     "sha256": "56c79e830dff33433c1ee66cea14ab2156d465a8de349d734f40235899bf1090",
-    "retrievedAt": "2026-11-16T22:00:03.630Z",
+    "retrievedAt": "2026-12-01T01:59:11.624Z",
     "etag": null,
     "lastModified": null,
     "bytes": 206297
   },
   "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roc.html": {
     "sha256": "c8942907e054cafa6eaff4005a94337fbd7dcf96ffb4b48a9696e45f7ba9c252",
-    "retrievedAt": "2026-11-16T22:00:04.415Z",
+    "retrievedAt": "2026-12-01T01:59:12.205Z",
     "etag": null,
     "lastModified": null,
     "bytes": 294792
   },
   "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/capex.html": {
     "sha256": "713eaa7f0f99997d9e3fa60249adc3547cc0934929f4a875ec94869c17806209",
-    "retrievedAt": "2026-11-16T22:00:05.018Z",
+    "retrievedAt": "2026-12-01T01:59:12.834Z",
     "etag": null,
     "lastModified": null,
     "bytes": 375398
   },
   "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/wacc.html": {
     "sha256": "04a4dd2188cbc9081d232b14599c299487ca67d54fb8e7e397bc4b8a2246d8e8",
-    "retrievedAt": "2026-11-16T22:00:05.615Z",
+    "retrievedAt": "2026-12-01T01:59:13.423Z",
     "etag": null,
     "lastModified": null,
     "bytes": 405334
